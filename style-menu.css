@@ -1,0 +1,61 @@
+/* Reset dasar agar tampilan konsisten di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f0f2f5;
+    height: 100vh;
+    display: flex; /* Membuat konten ke tengah secara vertikal & horizontal */
+    align-items: center;
+    justify-content: center;
+}
+
+.card-menu {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+}
+
+.card-menu h2 {
+    color: #2b2d42;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.card-menu p {
+    color: #6c757d;
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+/* Mengatur posisi tombol agar sejajar */
+.button-group {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.btn-custom {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #2b2d42;
+    color: #ffffff;
+    text-decoration: none; /* Menghilangkan garis bawah link */
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #8d99ae;
+    transform: translateY(-3px); /* Efek melayang saat kursor di atas tombol */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
