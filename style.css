@@ -109,3 +109,40 @@ footer {
         height: 100px;
     }
 }
+
+.btn-back-landing {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #2b2d42;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 15px;
+    background-color: #e9ecef;
+    border-radius: 8px;
+    position: absolute; 
+    top: 35px; 
+    left: 20px;
+    transition: all 0.3s ease;
+    border: 1px solid #dee2e6;
+    z-index: 999;
+}
+
+.btn-back-landing:hover {
+    background-color: #dee2e6;
+    color: #000;
+    transform: translateX(-5px);
+}
+
+/* Penyesuaian untuk layar HP */
+@media (max-width: 768px) {
+    .btn-back-landing {
+        position: relative;
+        top: 0;
+        left: 0;
+        margin: 10px auto 20px auto;
+        display: flex;
+        width: fit-content;
+    }
+}
